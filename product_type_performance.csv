@@ -1,0 +1,30 @@
+product_category,product_type,units_sold,revenue,category_revenue_share_pct
+Bakery,Biscotti,5788,19793.53,24.045892129369335
+Bakery,Pastry,6961,25655.99,31.16781938401985
+Bakery,Scone,10465,36866.12,44.7862884866108
+Branded,Clothing,221,6163.0,45.29286396707577
+Branded,Housewares,555,7444.0,54.70713603292423
+Coffee,Barista Espresso,24943,91406.2,33.860111289969765
+Coffee,Drip coffee,12891,31984.0,11.84801249257045
+Coffee,Gourmet brewed coffee,25973,70034.6,25.943309645828368
+Coffee,Organic brewed coffee,13012,37746.5,13.98264768480523
+Coffee,Premium brewed coffee,12431,38781.15,14.36591888682618
+Coffee beans,Espresso Beans,319,5560.25,13.871062298476373
+Coffee beans,Gourmet Beans,366,6798.0,16.958856437218177
+Coffee beans,Green beans,134,1340.0,3.342875496597876
+Coffee beans,House blend Beans,183,3294.0,8.217486481935374
+Coffee beans,Organic Beans,420,8509.5,21.22850674499972
+Coffee beans,Premium Beans,406,14583.5,36.38121254077248
+Drinking Chocolate,Hot chocolate,17457,72416.0,100.0
+Flavours,Regular syrup,7606,6084.8,72.36228712777091
+Flavours,Sugar free syrup,2905,2324.0,27.6377128722291
+Loose Tea,Black tea,303,2711.85,24.18358065206535
+Loose Tea,Chai tea,443,4301.25,38.35744096454305
+Loose Tea,Green tea,159,1470.75,13.115770136263109
+Loose Tea,Herbal tea,305,2729.75,24.343208247128487
+Packaged Chocolate,Drinking Chocolate,266,2728.04,61.89343957310489
+Packaged Chocolate,Organic Chocolate,221,1679.6,38.10656042689512
+Tea,Brewed Black tea,17462,47932.0,24.404555971955023
+Tea,Brewed Chai tea,26250,77081.95,39.24623973968202
+Tea,Brewed Green tea,8697,23852.5,12.144489512664967
+Tea,Brewed herbal tea,17328,47539.5,24.204714775697987
