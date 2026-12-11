@@ -10,7 +10,7 @@ st.caption("Interactive analysis of the supplied coffee shop transactions datase
 
 @st.cache_data
 def load_data():
-    path = Path("data/transactions_clean.csv")
+    path = Path("transactions_clean.csv")
     df = pd.read_csv(path, parse_dates=["transaction_date"])
     df["revenue"] = df["transaction_qty"] * df["unit_price"]
     return df
